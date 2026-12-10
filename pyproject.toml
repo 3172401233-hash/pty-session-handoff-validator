@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pty-session-handoff-validator"
+version = "1.0.0"
+description = "Bounded, fenced PTY master/slave handoff validator for rolling terminal-service upgrades"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task" }]
+keywords = ["pty", "terminal", "handoff", "rolling-upgrade", "validator"]
+
+[tool.setuptools]
+packages = ["pty_handoff_validator"]
+
+[tool.setuptools.package-data]
+pty_handoff_validator = ["guest.py"]
